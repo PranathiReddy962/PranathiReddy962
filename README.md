@@ -1,112 +1,108 @@
 <!-- Header Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FBC2D8,50:F7A1C4,100:EC6FA5&height=150&section=header&text=Hi%2C%20I%27m%20Pranathi%20Reddy%20Jogannagari%20%F0%9F%91%8B&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
 <div align="center">
-<a href="https://github.com/PranathiReddy962"><img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=20&pause=1000&color=93C572&center=true&vCenter=true&width=600&height=40&lines=Full-Stack+Software+Developer;Exploring+Generative+AI+%26+LLMs;Always+building+something+new" alt="Typing SVG" /></a>
+<a href="https://github.com/PranathiReddy962"><!-- Typing Animation -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=EC4899&center=true&vCenter=true&width=600&lines=Power+BI+Developer+%7C+Data+Analyst;DAX+%7C+Power+Query+%7C+SQL+Server;SSIS+Pipelines+%26+Star+Schema+Models;Turning+raw+data+into+decisions" alt="Typing SVG" />
 <br>
 <a href="mailto:pranathireddyj2000@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://github.com/PranathiReddy962"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<img src="https://komarev.com/ghpvc/?username=PranathiReddy962&color=blueviolet&style=for-the-badge&label=Profile+Views" />
+
 </div>
 
-## 🙋‍♀️ About Me
+#### 🔭 What I'm working on
 
-- 💻 **Full-Stack Software Developer** with 3 years of experience building web apps
-- ⚛️ I love working with **React, Node.js, and Express** to build fast, responsive products
-- 🤖 Currently exploring **Generative AI**: LLMs, RAG, and LangChain
-- 🎓 **M.S. Computer Science** from the University of Alabama at Birmingham
-- 📍 Based in **Portland, OR**
-- 💼 Open to **full-stack and GenAI** opportunities
+- 💼 **Power BI Developer** : building customer and product usage analytics (adoption, renewal risk, support trends) on a SQL Server warehouse and Power BI semantic models
+- 📊 Writing DAX for MAU, feature adoption, renewal performance, and time-intelligence comparisons
+- 🔁 Maintaining SSIS ETL and SCD Type 2 dimensions that track customer history over time
 
 ---
 
-## 🛠️ Tech Stack
+#### 🧠 Where I've been
 
-### 🎨 Frontend
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+- 🎓 M.S. Computer Science, University of Alabama at Birmingham (2025)
+- 🎓 B.Tech Computer Science & Engineering, JNTU Hyderabad (2022)
 
-### ⚙️ Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-FB015B?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+---
 
-### 🗄️ Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+#### 🛠️ Tech Stack
+##### BI and Visualization
+![Power BI Desktop](https://img.shields.io/badge/Power_BI_Desktop-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Power BI Service](https://img.shields.io/badge/Power_BI_Service-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Report Builder](https://img.shields.io/badge/Report_Builder_(Paginated)-F59E0B?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-0078D4?style=for-the-badge)
+![Power Query](https://img.shields.io/badge/Power_Query_(M)-217346?style=for-the-badge)
+![SSRS](https://img.shields.io/badge/SSRS-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![KPI Reporting](https://img.shields.io/badge/KPI_Reporting-EC4899?style=for-the-badge)
+![Dashboards](https://img.shields.io/badge/Dashboard_Development-DB2777?style=for-the-badge)
+ 
+##### Data Modeling
+![Star Schema](https://img.shields.io/badge/Star_Schema-A855F7?style=for-the-badge)
+![Fact and Dimension](https://img.shields.io/badge/Fact_%26_Dimension_Tables-9333EA?style=for-the-badge)
+![Kimball](https://img.shields.io/badge/Kimball_Methodology-7C3AED?style=for-the-badge)
+![SCD](https://img.shields.io/badge/SCD_Type_1%2F2-6D28D9?style=for-the-badge)
+![Surrogate Keys](https://img.shields.io/badge/Surrogate_Keys-8B5CF6?style=for-the-badge)
+![Date Dimensions](https://img.shields.io/badge/Date_Dimensions-A78BFA?style=for-the-badge)
+![Composite Models](https://img.shields.io/badge/Composite_Models-C084FC?style=for-the-badge)
+ 
+##### ETL and Data Integration
+![SSIS](https://img.shields.io/badge/SSIS-5C2D91?style=for-the-badge)
+![Lookup](https://img.shields.io/badge/Lookup-6D28D9?style=for-the-badge)
+![Derived Column](https://img.shields.io/badge/Derived_Column-7C3AED?style=for-the-badge)
+![Conditional Split](https://img.shields.io/badge/Conditional_Split-8B5CF6?style=for-the-badge)
+![Merge Join](https://img.shields.io/badge/Merge_Join-9333EA?style=for-the-badge)
+![Incremental Loads](https://img.shields.io/badge/Incremental_Loads-A855F7?style=for-the-badge)
+![Error Handling](https://img.shields.io/badge/Error_Handling-C026D3?style=for-the-badge)
+![SQL Server Agent](https://img.shields.io/badge/SQL_Server_Agent-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+ 
+##### Database and SQL
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![T-SQL](https://img.shields.io/badge/T--SQL-0078D4?style=for-the-badge)
+![Stored Procedures](https://img.shields.io/badge/Stored_Procedures-DC2626?style=for-the-badge)
+![Views](https://img.shields.io/badge/Views-EF4444?style=for-the-badge)
+![CTEs](https://img.shields.io/badge/CTEs-F43F5E?style=for-the-badge)
+![Window Functions](https://img.shields.io/badge/Window_Functions-E11D48?style=for-the-badge)
+![Indexing](https://img.shields.io/badge/Indexing_%26_Query_Optimisation-BE123C?style=for-the-badge)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-### ☁️ DevOps & Tools
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-### 🤖 AI / ML
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+ 
+##### Power BI Administration
+![Workspace Management](https://img.shields.io/badge/Workspace_Management-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Power BI Apps](https://img.shields.io/badge/Power_BI_Apps-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![RLS](https://img.shields.io/badge/Row--Level_Security-F59E0B?style=for-the-badge)
+![Gateway](https://img.shields.io/badge/On--Premises_Data_Gateway-D97706?style=for-the-badge)
+![Scheduled Refresh](https://img.shields.io/badge/Scheduled_Refresh-FBBF24?style=for-the-badge)
+![Incremental Refresh](https://img.shields.io/badge/Incremental_Refresh-F59E0B?style=for-the-badge)
+![Deployment](https://img.shields.io/badge/Report_Deployment-D97706?style=for-the-badge)
+![Dataset Management](https://img.shields.io/badge/Dataset_Management-B45309?style=for-the-badge)
+ 
+##### Performance and Tools
+![DAX Studio](https://img.shields.io/badge/DAX_Studio-2563EB?style=for-the-badge)
+![Tabular Editor](https://img.shields.io/badge/Tabular_Editor-1D4ED8?style=for-the-badge)
+![Performance Analyzer](https://img.shields.io/badge/Performance_Analyzer-3B82F6?style=for-the-badge)
+![SSMS](https://img.shields.io/badge/SSMS-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio_(SSDT)-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel_(Power_Pivot)-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+ 
+##### Programming and Version Control
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-### 📝 [YourSpace – Notes Application](https://github.com/PranathiReddy962/MERN_Project)
-A full-stack notes app with lightning-fast CRUD APIs, Redis-based rate limiting to prevent abuse, and Docker containerization for easy deployment.
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-### 📚 [LitReco – Book Recommender System](https://github.com/PranathiReddy962/LitReco_BookRecommendation_Website)
-A collaborative filtering recommendation engine trained on 10,000+ user ratings, served through a responsive Flask web app for real-time book suggestions.
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-
-### 🍔 [CraveFlare – Interactive Food Menu](https://github.com/PranathiReddy962/Website_Frontend)
-A mobile-first food menu web app with dynamic category filtering, designed to look great across 4+ device breakpoints.
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-
-### 🚧 AI Document Assistant (RAG) — *In Progress*
-Upload documents and ask questions in natural language, with answers grounded in your own files using Retrieval Augmented Generation.
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LLM](https://img.shields.io/badge/LLM-A855F7?style=flat-square&logo=openai&logoColor=white)
-
----
-
-## 💼 Experience
-
-| 🏢 Company | 👩‍💻 Role | 📅 Duration |
-|---|---|---|
-| **Jama Software** | Software Developer | Jan 2026 – Present |
-| **Deloitte USI** | Software Developer | Dec 2021 – Jun 2023 |
-
----
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+ 
+##### Collaboration and Methods
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white)
+![Agile](https://img.shields.io/badge/Agile_%2F_Scrum-0EA5E9?style=for-the-badge)
+![Requirements](https://img.shields.io/badge/Requirements_Gathering-0284C7?style=for-the-badge)
+![UAT](https://img.shields.io/badge/UAT-0369A1?style=for-the-badge)
+![Data Validation](https://img.shields.io/badge/Data_Validation-16A34A?style=for-the-badge)
+ 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF9ACB,50:F472B6,100:DB2777&height=4" width="100%"/>
 
 <div align="center">
 
 ### 🤝 Let's Connect!
-💌 Open to full-stack and GenAI roles, reach out anytime at **[pranathireddyj2000@gmail.com](mailto:pranathireddyj2000@gmail.com)**
 
 ⭐ *Thanks for visiting my profile!* ⭐
 
